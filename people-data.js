@@ -138,5 +138,20 @@ const PEOPLE = [
     learning: "肩書きや経歴がどれほど大きくても、その人らしさは目の前の人にどう向き合うかにあらわれる。実績を前に出さず、いつもと変わらない優しい笑顔で寄り添い、さらっと背中を押す姿から、人との向き合い方を教えてもらった。",
     tags: ["経営", "人事", "コンサルティング", "社会課題", "つながり"],
     facebook: "https://www.facebook.com/yamato.ojima/posts/pfbid02rmNMPtXXBMvFWMR1BBSG7fFSU4UXqiyApp1gr4mqojhUX1t52aeV2gULip94tazKl?locale=ja_JP"
+  },
+  {
+    no: "015", image: "person015.jpg", illustration: "person015-portrait.jpg", name: "こはら なつ",
+    role: "イラストレーター／『もちこともちお』作者",
+    copy: "「ないのは時間じゃない。覚悟。」夢への一歩を踏み出した人。",
+    summary: "子どもの頃から絵を描くことが好きで、大学のこども芸術学科で学んだ後、保育士兼アトリエリスタとして4年間勤務。高知の蔦屋書店でのポップアップで、大塚先生の紹介をきっかけに出会った。『もちこともちお』の温かな世界を生み出し、似顔絵も描いてくれた。",
+    turningPoint: "コロナ禍で時間ができたのに、夢だったイラストの仕事に取り組めていない自分に気づいたこと。『ないのは時間じゃない。覚悟。』と考え、保育園を辞めてイラストレーターになる決断をした。",
+    learning: "時間がないことを言い訳にしていないか。できた時間を何に使っているか。なつさんの決断に、自分の覚悟を問い直された。予想外の『くいしんぼきさらぎのチキン南蛮弁当』の話にも笑顔と元気をもらった。",
+    tags: ["イラスト", "アート", "子ども", "挑戦", "覚悟"],
+    facebook: "https://www.facebook.com/yamato.ojima/posts/pfbid0ZpJiQrkGG7hZQ219LXiZkvv5PztBZkj1zVrY8fbZVjCSb5VXdeJaxXo43pCHziasl?locale=ja_JP",
+    links: [
+      { label: "Instagram（こはらなつさん）", url: "https://www.instagram.com/kohara_natsu/" },
+      { label: "Instagram（もちこともちお）", url: "https://www.instagram.com/mochiko_and_mochio/" },
+      { label: "Voicy（日々のほっこりラジオ）", url: "https://voicy.jp/channel/3561" }
+    ]
   }
 ];

@@ -22,7 +22,12 @@
       <div><strong>どんな人？</strong> ${escapeHTML(person.summary)}</div>
       <div><strong>転機</strong> ${escapeHTML(person.turningPoint)}</div>
       <div><strong>小島が学んだこと</strong> ${escapeHTML(person.learning)}</div>
-    </div>`;
+    </div>
+    ${person.illustration ? `<figure class="person-illustration"><img src="${escapeHTML(person.illustration)}" alt="${escapeHTML(person.name)}さんが描いた小島大和ともちこ・もちおの似顔絵" loading="lazy"><figcaption>描いていただいた似顔絵「もちこ と やまと と もちお」</figcaption></figure>` : ""}`;
+
+  const externalLinksHTML = (person) => (person.links || []).map((link) =>
+    `<a class="button button-small button-light" href="${escapeHTML(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(link.label)}</a>`
+  ).join("");
 
   const featuredCard = (person) => `
     <article class="card person-card${person.no === "014" ? " photo-focus-014" : ""}">
@@ -36,6 +41,7 @@
         ${tagsHTML(person.tags)}
         <div class="person-actions">
           <a class="button button-small button-light" href="${escapeHTML(person.facebook)}" target="_blank" rel="noopener noreferrer">Facebookで全文を読む</a>
+          ${externalLinksHTML(person)}
         </div>
       </div>
     </article>`;
@@ -82,6 +88,7 @@
           ${tagsHTML(person.tags)}
           <div class="person-actions">
             <a class="button button-small button-light" href="${escapeHTML(person.facebook)}" target="_blank" rel="noopener noreferrer">Facebookで全文を読む</a>
+            ${externalLinksHTML(person)}
           </div>
         </details>
       </div>

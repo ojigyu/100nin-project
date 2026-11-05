@@ -166,6 +166,9 @@ button { font: inherit; }
 .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
 .tag { padding: 5px 10px; border-radius: 999px; background: #f1ede7; color: #555; font-size: 12px; }
 .person-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 17px; }
+.person-illustration { margin: 20px 0 8px; }
+.person-illustration img { width: 100%; max-width: 560px; border-radius: 12px; }
+.person-illustration figcaption { margin-top: 6px; color: var(--muted); font-size: 13px; }
 .all-people-cta { margin-top: 28px; padding: 26px; text-align: center; border: 1px solid #ead9bf; border-radius: var(--radius); background: #fff8e8; }
 .all-people-cta strong { display: block; font-size: 22px; }
 .all-people-cta p { margin: 5px 0 14px; color: var(--muted); }
