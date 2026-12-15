@@ -156,7 +156,7 @@ const PEOPLE = [
   },
   {
     "no": "016",
-    "image": "person016.jpg",
+    "image": "person016.jpg?v=20261215-3",
     "name": "中野覚",
     "role": "水産分野で研究・事業に携わる",
     "copy": "自信がつくまで、待ってたら。",

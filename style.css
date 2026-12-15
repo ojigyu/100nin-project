@@ -340,7 +340,7 @@ button { font: inherit; }
 }
 
 /* Keep both interview participants in frame on all layouts. */
-#featured-people .person-image[src="person016.jpg"],
+#featured-people .person-image[src^="person016.jpg"],
 #person-016 .person-image {
   object-fit: contain;
   object-position: center;
