@@ -338,3 +338,11 @@ button { font: inherit; }
   grid-template-columns: minmax(0, 1fr);
   min-height: 0;
 }
+
+/* Keep both interview participants in frame on all layouts. */
+#featured-people .person-image[src="person016.jpg"],
+#person-016 .person-image {
+  object-fit: contain;
+  object-position: center;
+  background: #171717;
+}
