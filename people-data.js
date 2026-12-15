@@ -153,5 +153,21 @@ const PEOPLE = [
       { label: "Instagram（もちこともちお）", url: "https://www.instagram.com/mochiko_and_mochio/" },
       { label: "Voicy（日々のほっこりラジオ）", url: "https://voicy.jp/channel/3561" }
     ]
+  },
+  {
+    "no": "016",
+    "name": "中野覚",
+    "role": "水産分野で研究・事業に携わる",
+    "copy": "自信がつくまで、待ってたら。",
+    "summary": "オンラインの集まりで出会った覚さん。ホームページから、人生年表を添えて100人プロジェクトに申し込んでくれました。第1部では、その年表をたどりながら、覚さんがどんな選択をしてきたのかを聴きました。",
+    "turningPoint": "社長就任の打診を受けたとき、60歳で退職して妻と旅をするという約束を選びました。",
+    "learning": "自信がついてから一歩を踏み出すのではない。勇気を出して一歩踏み出すからこそ、その経験が自信をつくる。覚さんの話を聴いて、自分は何を選ぶのかと考えました。",
+    "tags": [
+      "勇気",
+      "選択",
+      "挑戦"
+    ],
+    "facebook": "https://www.facebook.com/yamato.ojima/posts/pfbid0NebvC9tr81kLLgjL24uYNN4HKAoSuKb2d2CPc6WcPa6vSrguLPK3FCqK5H5BVCZHl",
+    "facebookLabel": "第1部を読む"
   }
 ];

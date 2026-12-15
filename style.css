@@ -332,3 +332,9 @@ button { font: inherit; }
   html { scroll-behavior: auto; }
   .button { transition: none; }
 }
+
+/* Text-only entries do not reserve an empty portrait column. */
+.compact-person.person-without-image {
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+}

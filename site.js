@@ -31,7 +31,7 @@
 
   const featuredCard = (person) => `
     <article class="card person-card${person.no === "014" ? " photo-focus-014" : ""}">
-      <img class="person-image" src="${escapeHTML(person.image)}" alt="${escapeHTML(person.name)}さんと小島大和の対談写真" loading="lazy">
+      ${person.image ? `<img class="person-image" src="${escapeHTML(person.image)}" alt="${escapeHTML(person.name)}さんと小島大和の対談写真" loading="lazy">` : ""}
       <div class="person-card-body">
         <div class="person-no">No.${escapeHTML(person.no)}</div>
         <h3 class="person-name">${escapeHTML(person.name)}さん</h3>
@@ -40,7 +40,7 @@
         ${detailHTML(person)}
         ${tagsHTML(person.tags)}
         <div class="person-actions">
-          <a class="button button-small button-light" href="${escapeHTML(person.facebook)}" target="_blank" rel="noopener noreferrer">Facebookで全文を読む</a>
+          <a class="button button-small button-light" href="${escapeHTML(person.facebook)}" target="_blank" rel="noopener noreferrer">${escapeHTML(person.facebookLabel || "Facebookで全文を読む")}</a>
           ${externalLinksHTML(person)}
         </div>
       </div>
@@ -75,8 +75,8 @@
   };
 
   const compactCard = (person) => `
-    <article class="card compact-person${Number(person.no) >= 10 ? " compact-person-wide" : ""}${photoFocusClass[person.no] || ""}${person.no === "002" || person.no === "003" ? " expanded-photo-zoom" : ""}" id="person-${escapeHTML(person.no)}" style="--expanded-photo-focus: ${expandedPhotoFocus[person.no] || "50%"}; --expanded-zoom-origin: ${expandedZoomOrigin[person.no] || "50%"}">
-      <div class="person-image-frame"><img class="person-image" src="${escapeHTML(person.image)}" alt="${escapeHTML(person.name)}さんと小島大和の対談写真" loading="lazy"></div>
+    <article class="card compact-person${person.image ? "" : " person-without-image"}${Number(person.no) >= 10 ? " compact-person-wide" : ""}${photoFocusClass[person.no] || ""}${person.no === "002" || person.no === "003" ? " expanded-photo-zoom" : ""}" id="person-${escapeHTML(person.no)}" style="--expanded-photo-focus: ${expandedPhotoFocus[person.no] || "50%"}; --expanded-zoom-origin: ${expandedZoomOrigin[person.no] || "50%"}">
+      ${person.image ? `<div class="person-image-frame"><img class="person-image" src="${escapeHTML(person.image)}" alt="${escapeHTML(person.name)}さんと小島大和の対談写真" loading="lazy"></div>` : ""}
       <div class="compact-body">
         <div class="person-no">No.${escapeHTML(person.no)}</div>
         <h2 class="person-name">${escapeHTML(person.name)}さん</h2>
@@ -87,7 +87,7 @@
           ${detailHTML(person)}
           ${tagsHTML(person.tags)}
           <div class="person-actions">
-            <a class="button button-small button-light" href="${escapeHTML(person.facebook)}" target="_blank" rel="noopener noreferrer">Facebookで全文を読む</a>
+            <a class="button button-small button-light" href="${escapeHTML(person.facebook)}" target="_blank" rel="noopener noreferrer">${escapeHTML(person.facebookLabel || "Facebookで全文を読む")}</a>
             ${externalLinksHTML(person)}
           </div>
         </details>
